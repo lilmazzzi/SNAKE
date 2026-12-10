@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080B08">
+  <title>SNAKE</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="app">
+    <section id="home" class="screen">
+      <header>
+        <h1 dir="ltr">SNAKE</h1>
+        <p class="subtitle">سامانه تشخیص و تحلیل انتخاب</p>
+      </header>
+      <p>یکی از گزینه‌های زیر را انتخاب کنید.</p>
+      <div class="options">
+        <button type="button" class="option" data-animal="lion"><span class="mark" aria-hidden="true"></span>شیر</button>
+        <button type="button" class="option" data-animal="tiger"><span class="mark" aria-hidden="true"></span>ببر</button>
+        <button type="button" class="option" data-animal="leopard"><span class="mark" aria-hidden="true"></span>پلنگ</button>
+        <button type="button" class="option" data-animal="snake"><span class="mark" aria-hidden="true"></span>مار</button>
+      </div>
+      <button type="button" id="soundToggle" class="ghost" aria-pressed="false">صدا: خاموش</button>
+    </section>
+
+    <section id="processing" class="screen" hidden>
+      <div class="scanner" aria-hidden="true"></div>
+      <p role="status">در حال بررسی انتخاب شما...</p>
+    </section>
+
+    <section id="good" class="screen" hidden>
+      <div class="panel">
+        <h2>شانس آوردی!</h2>
+        <button type="button" id="backButton" class="ghost">بازگشت به صفحه اصلی</button>
+      </div>
+    </section>
+
+    <section id="warning" class="screen" hidden>
+      <div class="panel danger" role="alert">
+        <h2>هشدار! انتخاب خطرناک!</h2>
+      </div>
+    </section>
+
+    <section id="countdown" class="screen" hidden>
+      <div id="ring" class="ring">
+        <span id="number" role="timer" aria-live="assertive"></span>
+      </div>
+    </section>
+
+    <section id="bad" class="screen" hidden>
+      <h2 class="farewell">بای بای</h2>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
